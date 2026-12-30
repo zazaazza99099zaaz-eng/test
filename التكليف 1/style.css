@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+:root {
+  --navy: #14243a;
+  --blue: #245b91;
+  --gold: #e6b84a;
+  --paper: #f5f7fb;
+  --ink: #243247;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+  line-height: 1.9;
+}
+.container { width: min(1100px, 92%); margin: auto; }
+.hero {
+  color: white;
+  padding: 48px 0 38px;
+  background: linear-gradient(125deg, #101d30, #245b91);
+  border-bottom: 5px solid var(--gold);
+}
+.eyebrow { color: #f4d88e; margin: 0; font-weight: 700; }
+h1 { margin: 4px 0; font-size: clamp(2rem, 5vw, 3.5rem); direction: ltr; text-align: right; }
+.subtitle { margin: 0 0 18px; color: #e3ebf5; font-size: 1.15rem; }
+.student { display: flex; flex-wrap: wrap; gap: 10px 28px; color: #fff; font-size: .95rem; }
+.intro { padding: 28px 0 18px; }
+h2 { margin: 0 0 8px; color: var(--navy); }
+.search-label { display: block; margin: 16px 0 5px; font-weight: 700; }
+input {
+  width: 100%; max-width: 460px; padding: 12px 15px;
+  border: 1px solid #cbd5e1; border-radius: 10px;
+  background: white; font: inherit; outline-color: var(--blue);
+}
+.table-wrap {
+  overflow-x: auto; background: white; border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(20,36,58,.08);
+}
+table { width: 100%; border-collapse: collapse; min-width: 720px; }
+th { background: var(--navy); color: white; padding: 13px; }
+td { padding: 13px 15px; border-bottom: 1px solid #e5eaf1; vertical-align: top; }
+tbody tr:hover { background: #f1f6fc; }
+td:first-child { width: 95px; text-align: center; }
+td:nth-child(2) { width: 190px; text-align: center; font-weight: 700; color: var(--blue); }
+.code {
+  display: inline-block; direction: ltr; background: #eaf1f9; color: #173d64;
+  padding: 2px 12px; border-radius: 7px; font-weight: 800;
+}
+.note { margin: 18px 0 32px; color: #596579; font-size: .9rem; }
+.empty { text-align: center; padding: 20px; color: #68758a; }
+footer { background: var(--navy); color: #dbe5f0; padding: 15px 0; text-align: center; }
+@media (max-width: 600px) {
+  .hero { padding: 32px 0 25px; }
+  .student { display: grid; gap: 2px; }
+  td { padding: 10px; }
+}
